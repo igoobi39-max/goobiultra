@@ -30,7 +30,7 @@ const MODEL_MAPPING = {
   'gpt-4o':            'deepseek-ai/deepseek-v4.1-flash',
 
   // --- NVIDIA Nemotron ---
-  'nvdU':  'nvidia/nemotron-3-Ultra-550B-A55B-NVFP4',
+  'nvdU':  'nvidia/nemotron-3-ultra-550b-a55b',
   'nvdS':  'nvidia/nemotron-3-super-120b-a12b',
   'nvdT':  'nvidia/nemotron-3.5-super-vl-120b-a12b',
 
