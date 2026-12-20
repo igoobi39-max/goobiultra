@@ -47,7 +47,7 @@ const MODEL_MAPPING = {
   'glm':    'z-ai/glm-5.3',
 
   // --- MiniMax (free endpoint) ---
-  'minimax':    'minimaxai/minimax-m2.7',
+  'minimax':    'minimaxai/minimax-m3.1-flash',
   'minimax2':    'minimaxai/minimax-m3',
   // --- Google ---
   'gemma':      'moonshotai/kimi-k3.1-pro',
