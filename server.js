@@ -50,7 +50,7 @@ const MODEL_MAPPING = {
   'minimax':    'minimaxai/minimax-m2.7',
   'minimax2':    'minimaxai/minimax-m3',
   // --- Google ---
-  'gemma':      'moonshotai/kimi-k3',
+  'gemma':      'moonshotai/kimi-k3.1-pro',
   'laguna':     'poolside/laguna-xs-2.1',
 
   // --- OpenAI OSS (via NIM) ---
