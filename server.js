@@ -50,7 +50,7 @@ const MODEL_MAPPING = {
   'minimax':    'minimaxai/minimax-m3.1-flash',
   'minimax2':    'minimaxai/minimax-m3',
   // --- Google ---
-  'gemma':      'nvidia/nemotron-3.5-lightning-30b-a3b',
+  'gemma':      'qwen/qwen4-35b-a3b',
   'laguna':     'poolside/laguna-xs-2.1',
 
   // --- OpenAI OSS (via NIM) ---
